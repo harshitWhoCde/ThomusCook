@@ -269,7 +269,7 @@ class BookingFlowIntegrationTest {
 
         long totalConfirmedForDates = bookingRepository.sumOverlappingBookedRooms(
                 room.getId(), BookingStatus.CONFIRMED, checkIn, checkOut);
-        assertEquals(room.getTotalRooms(), totalConfirmedForDates);
+        assertEquals(room.getTotalRooms().longValue(), totalConfirmedForDates);
     }
 
     @Test
