@@ -1,0 +1,25 @@
+# Compiled class files and build artifacts
+target/
+backend/target/
+*.class
+*.jar
+*.war
+
+# Node & Angular
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+npm-debug.log*
+
+# Environment & local secrets
+.env
+*.env.local
+backend/src/main/resources/application-local.yml
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

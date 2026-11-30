@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="skyMn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="65%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#skyMn)"/>
+  <polygon points="0,360 190,140 380,360" fill="#64748B"/>
+  <polygon points="190,140 138,205 190,192 242,205" fill="#F8FAFC"/>
+  <polygon points="260,360 470,110 680,360" fill="#475569"/>
+  <polygon points="470,110 412,182 470,168 528,182" fill="#FFFFFF"/>
+  <polygon points="520,360 690,175 800,310 800,360" fill="#334155"/>
+  <rect y="355" width="800" height="145" fill="#14532D"/>
+  <rect x="260" y="275" width="260" height="105" fill="#78350F"/>
+  <polygon points="235,280 390,205 545,280" fill="#451A03"/>
+  <rect x="355" y="305" width="70" height="55" rx="4" fill="#FDE047" opacity="0.9"/>
+  <text x="40" y="455" fill="#FFFFFF" font-family="Georgia, serif" font-size="28" font-weight="bold">Manali • Himalayan Retreat</text>
+</svg>

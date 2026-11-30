@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="skyM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="55%" stop-color="#D97B59"/>
+      <stop offset="100%" stop-color="#F4B886"/>
+    </linearGradient>
+    <linearGradient id="seaM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#27537A"/>
+      <stop offset="100%" stop-color="#132A42"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="330" fill="url(#skyM)"/>
+  <circle cx="620" cy="145" r="52" fill="#FFE0A3" opacity="0.9"/>
+  <rect y="330" width="800" height="170" fill="url(#seaM)"/>
+  <path d="M0 355 Q120 345 240 355 T480 355 T800 355" fill="none" stroke="#F4B886" stroke-width="2" opacity="0.45"/>
+  <path d="M60 330 L60 220 L110 220 L110 190 L185 190 L185 170 L215 170 L215 190 L290 190 L290 220 L340 220 L340 330 Z" fill="#2A1D24"/>
+  <path d="M172 330 L172 252 Q200 222 228 252 L228 330 Z" fill="#F4B886" opacity="0.85"/>
+  <rect x="420" y="185" width="210" height="145" rx="6" fill="#232B3A"/>
+  <path d="M490 185 Q525 140 560 185 Z" fill="#323D52"/>
+  <g fill="#FFD98E" opacity="0.9">
+    <rect x="445" y="210" width="22" height="30" rx="3"/><rect x="482" y="210" width="22" height="30" rx="3"/>
+    <rect x="519" y="210" width="22" height="30" rx="3"/><rect x="556" y="210" width="22" height="30" rx="3"/>
+    <rect x="593" y="210" width="22" height="30" rx="3"/>
+    <rect x="445" y="258" width="22" height="30" rx="3"/><rect x="482" y="258" width="22" height="30" rx="3"/>
+    <rect x="519" y="258" width="22" height="30" rx="3"/><rect x="556" y="258" width="22" height="30" rx="3"/>
+    <rect x="593" y="258" width="22" height="30" rx="3"/>
+  </g>
+  <text x="40" y="455" fill="#FFFFFF" font-family="Georgia, serif" font-size="28" font-weight="bold" opacity="0.92">Mumbai • Colaba Seafront</text>
+</svg>

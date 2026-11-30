@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="65%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="oceanG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#skyG)"/>
+  <circle cx="650" cy="95" r="46" fill="#FDE047"/>
+  <rect y="295" width="800" height="90" fill="url(#oceanG)"/>
+  <rect y="380" width="800" height="120" fill="#F5E1B9"/>
+  <rect x="130" y="235" width="320" height="150" rx="8" fill="#FFFBEB"/>
+  <polygon points="110,240 290,175 470,240" fill="#B45309"/>
+  <rect x="255" y="295" width="70" height="90" rx="35" fill="#0F766E"/>
+  <rect x="165" y="275" width="55" height="55" rx="4" fill="#38BDF8" opacity="0.7"/>
+  <rect x="360" y="275" width="55" height="55" rx="4" fill="#38BDF8" opacity="0.7"/>
+  <path d="M590 385 Q610 250 645 155" stroke="#78350F" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <g fill="#15803D">
+    <path d="M645 155 Q580 125 535 165 Q595 165 645 155Z"/>
+    <path d="M645 155 Q620 95 660 75 Q665 115 645 155Z"/>
+    <path d="M645 155 Q710 115 745 155 Q690 165 645 155Z"/>
+    <path d="M645 155 Q705 170 725 215 Q675 190 645 155Z"/>
+  </g>
+  <text x="40" y="458" fill="#1E293B" font-family="Georgia, serif" font-size="28" font-weight="bold">Goa • Candolim Coast</text>
+</svg>

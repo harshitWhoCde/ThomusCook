@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="skyJ" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A3412"/>
+      <stop offset="60%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#skyJ)"/>
+  <circle cx="400" cy="140" r="58" fill="#FEF08A" opacity="0.85"/>
+  <rect y="365" width="800" height="135" fill="#7C2D12"/>
+  <rect x="130" y="195" width="540" height="175" fill="#E07A5F"/>
+  <path d="M210 195 Q250 130 290 195 Z" fill="#C2410C"/>
+  <path d="M350 195 Q400 110 450 195 Z" fill="#B45309"/>
+  <path d="M510 195 Q550 130 590 195 Z" fill="#C2410C"/>
+  <g fill="#FEF3C7">
+    <path d="M180 365 L180 280 Q210 245 240 280 L240 365 Z"/>
+    <path d="M365 365 L365 265 Q400 225 435 265 L435 365 Z"/>
+    <path d="M560 365 L560 280 Q590 245 620 280 L620 365 Z"/>
+  </g>
+  <text x="40" y="455" fill="#FFFBEB" font-family="Georgia, serif" font-size="28" font-weight="bold">Jaipur • Pink City Haveli</text>
+</svg>

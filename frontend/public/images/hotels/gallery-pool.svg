@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#E0F2FE"/>
+  <rect y="260" width="800" height="240" fill="#0284C7"/>
+  <rect x="80" y="290" width="640" height="150" rx="20" fill="#38BDF8"/>
+  <path d="M120 350 Q260 330 400 350 T680 350" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.7"/>
+  <circle cx="650" cy="100" r="45" fill="#FDE047"/>
+  <rect x="130" y="190" width="160" height="22" rx="11" fill="#F8FAFC"/>
+  <rect x="330" y="190" width="160" height="22" rx="11" fill="#F8FAFC"/>
+  <text x="40" y="468" fill="#FFFFFF" font-family="Georgia, serif" font-size="28" font-weight="bold">Poolside &amp; Relaxation Deck</text>
+</svg>

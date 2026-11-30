@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#1C1917"/>
+  <rect y="330" width="800" height="170" fill="#44403C"/>
+  <circle cx="220" cy="110" r="24" fill="#FCD34D" opacity="0.9"/>
+  <circle cx="400" cy="110" r="24" fill="#FCD34D" opacity="0.9"/>
+  <circle cx="580" cy="110" r="24" fill="#FCD34D" opacity="0.9"/>
+  <ellipse cx="400" cy="340" rx="210" ry="42" fill="#FFFBEB"/>
+  <rect x="385" y="340" width="30" height="90" fill="#78350F"/>
+  <circle cx="340" cy="325" r="18" fill="#EA580C"/>
+  <circle cx="450" cy="325" r="18" fill="#16A34A"/>
+  <text x="40" y="458" fill="#FEF3C7" font-family="Georgia, serif" font-size="28" font-weight="bold">Curated Culinary Dining</text>
+</svg>
